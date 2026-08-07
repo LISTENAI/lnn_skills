@@ -1,0 +1,4 @@
+interface:
+  display_name: "LNN Quant Training"
+  short_description: "Linger混合精度、量化训练、精度优化与ONNX验证"
+  default_prompt: "Use $lnn-quant-training to design and validate a reproducible Linger mixed-precision QAT and ONNX export workflow."
