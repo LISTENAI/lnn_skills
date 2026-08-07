@@ -1,0 +1,4 @@
+interface:
+  display_name: "LNN Model Design"
+  short_description: "评估并迭代 Linger/Thinker 模型结构适配"
+  default_prompt: "Use $lnn-model-design to assess a proposed model architecture against Linger/Thinker hardware and operator constraints."
